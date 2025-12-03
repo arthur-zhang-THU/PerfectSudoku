@@ -81,16 +81,12 @@ pip install pyinstaller
 
 # 执行打包命令
 pyinstaller --onefile --windowed --name "完美数独" main.py
-```
 
-## 📸 截图 (Screenshots)
-
-*(此处建议放一张游戏运行截图，展示高亮和仪表盘效果)*
 
 -----
 
-**Author:** [你的名字]  
-**Developed with:** Python & AI Assistance
+**Author:** Arthur Zhang  
+**Developed with:** Python
 
 ```
 ```
